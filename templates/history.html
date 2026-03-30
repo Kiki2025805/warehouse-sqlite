@@ -1,0 +1,15 @@
+<h1>Operation History</h1>
+
+<ul>
+    {% for tx in history %}
+        <li>
+            {{ tx.operation }} |
+            {{ tx.product_name }} |
+            price: {{ tx.unit_price }} |
+            pieces: {{ tx.pieces }} |
+            amount: {{ tx.amount_change }}
+        </li>
+    {% endfor %}
+</ul>
+
+<a href="/">Back to Main Page</a>

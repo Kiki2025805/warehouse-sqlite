@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warehouse App</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/spectre.css/dist/spectre.min.css">
+</head>
+<body>
+
+<div class="container grid-lg">
+    <h1>Accounting and Warehouse System</h1>
+
+    <h2>Current Stock Level</h2>
+    <p>{{ stock }} pieces</p>
+
+    <h2>Current Account Balance</h2>
+    <p>${{ balance }}</p>
+
+    <h3>Operations</h3>
+
+    <a href="/purchase/" class="btn btn-primary">Purchase Form</a>
+    <a href="/sale/" class="btn btn-success">Sale Form</a>
+    <a href="/balance/" class="btn btn-warning">Balance Change</a>
+
+    <br><br>
+
+    <a href="/history/">Go to History Page</a>
+</div>
+
+</body>
+</html>
